@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Перед тем как написать</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:Consolas, monospace;
+    background:radial-gradient(circle at 20% 20%, #2f4fd1, #0b1a4a 70%);
+    overflow:hidden;
+}/* animated pattern */ body::before{ content:""; position:fixed; inset:0; background-image:radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px); background-size:22px 22px; animation:move 20s linear infinite; }
+
+@keyframes move{ from{transform:translate(0,0);} to{transform:translate(40px,40px);} }
+
+.window{ width:90%; max-width:700px; background:rgba(5,10,40,0.8); backdrop-filter:blur(10px); border-radius:14px; padding:25px; box-shadow:0 15px 50px rgba(0,0,0,0.6); border:1px solid rgba(255,255,255,0.1); }
+
+.header{ display:flex; gap:8px; margin-bottom:15px; }
+
+.dot{ width:10px; height:10px; border-radius:50%; }
+
+.red{background:#ff5f56;} .yellow{background:#ffbd2e;} .green{background:#27c93f;}
+
+.text{ font-weight:800; color:#e6ecff; line-height:1.7; font-size:17px; white-space:pre-line; }
+
+.cursor{ display:inline-block; width:10px; background:#e6ecff; animation:blink 1s infinite; }
+
+@keyframes blink{ 0%,50%,100%{opacity:1;} 25%,75%{opacity:0;} } </style>
+
+</head>
+<body><div class="window">
+<div class="header">
+<div class="dot red"></div>
+<div class="dot yellow"></div>
+<div class="dot green"></div>
+</div><div class="text">
+Если ты зашел изучить мой профиль — прочитай это перед тем как писать.Я не люблю переписки в стиле: 🚪 «Привет» … и потом тишина, пока я не отвечу.
+
+Если пишешь — пиши сразу по делу.
+
+Как выглядит странный диалог: 🗿 Привет 🗿 Как дела 🗿 Можно вопрос?
+
+Как выглядит нормальный диалог: ⚡ Привет. У меня вопрос по ___ ⚡ Привет. Пишу по поводу ___ ⚡ Привет. Хотел спросить ___
+
+Экономим время друг друга. Есть дело — пиши сразу. Если сообщение начинается и заканчивается словом «привет», ответа может не быть. <span class="cursor"></span>
+
+</div>
+</div></body>
+</html>
